@@ -1,2 +1,0 @@
-# Fryserlager
-Mit fryserlager
